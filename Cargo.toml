@@ -1,0 +1,18 @@
+[package]
+name = "json-pluck"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Pluck a single value out of a serde_json::Value by dotted path or simple JSONPath. Lossy, forgiving, intended for LLM-emitted JSON."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/json-pluck"
+homepage = "https://github.com/MukundaKatta/json-pluck"
+documentation = "https://docs.rs/json-pluck"
+readme = "README.md"
+keywords = ["json", "jsonpath", "llm", "pluck", "extract"]
+categories = ["parsing", "encoding"]
+exclude = [".github/*", "target/*"]
+
+[dependencies]
+serde_json = "1"
